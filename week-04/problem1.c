@@ -5,10 +5,12 @@
 int main()
 {
     char str[1000];
-    int l=0;
-    scanf("%[^\n]s",str);
-    while(str[l]!='\0'){
+      scanf("%[^\n]s",str);
+      int l=0;
+      for (int i=0;str[i]!='\0';i++){
+
         l++;
-    }
-    printf("The length is:%d",l);
+      }
+      printf("Input:%s\n",str);
+      printf("The length:%d",l);
 }
